@@ -1,4 +1,4 @@
-## Reverse proxy:
+## Reverse proxy
 - Bạn có thể sử dụng Nginx để reverse proxy cho ứng dụng nodejs của mình.
 - Dễ cài đặt, hiệu xuất cao.
 - Bạn có thể cài đặt bằng hướng dẫn sau: [Nginx](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-20-04)

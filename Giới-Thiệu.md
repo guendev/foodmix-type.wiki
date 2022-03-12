@@ -1,4 +1,4 @@
-# FoodMix
+## Tổng Quan
 
 > Api công thức nấu ăn, sử dụng Typescript. Hỗ trợ RestFul và Graphql
 

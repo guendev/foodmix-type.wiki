@@ -36,7 +36,7 @@ interface IResponseJson {
 > Chúng tôi sử dụng Subscription(Realtime) để tạo ra các đăng ký thông báo trên mỗi tài khoản.
 ```graphql
 type Notify {
-    user: String! # _id
+    user: User!
     error: Boolean
     msg: String!
 }
